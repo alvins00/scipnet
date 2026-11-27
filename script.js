@@ -1,10 +1,10 @@
 function checkPassword() {
     var enteredPassword = document.getElementById('password').value;
-    var correctPassword = 'nigger'; // Replace 'your_password' with the actual password
+    var correctPassword = 'password123'; 
 
     if (enteredPassword === correctPassword) {
-        window.location.href = 'cihome.htm'; // Redirect to success page
+        window.location.href = 'cihome.htm'; 
     } else {
-        alert('INVALID ACCESS KEY');
+        alert('ACCESS DENIED');
     }
 }
